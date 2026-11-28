@@ -1,0 +1,217 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'School',
+  description: 'Discover Strong Tower School, where children grow in confidence, character, knowledge, and faith.',
+}
+
+const values = [
+  { n: '01', title: 'Confident Minds', desc: 'Clear teaching and active learning help children build strong foundations and believe in their ability.' },
+  { n: '02', title: 'Kind Hearts', desc: 'Respect, empathy, and service are practiced every day — not simply spoken about.' },
+  { n: '03', title: 'Purposeful Lives', desc: 'Faith and character help learners make wise choices and use their gifts for good.' },
+]
+
+const programs = [
+  { tag: 'Learn', title: 'Strong Foundations', desc: 'Core learning experiences designed to develop understanding, communication, and problem-solving.' },
+  { tag: 'Create', title: 'Expression & Imagination', desc: 'Opportunities to make, perform, explore ideas, and discover individual gifts.' },
+  { tag: 'Belong', title: 'Community & Character', desc: 'A caring culture where cooperation, prayer, service, and friendship shape the school day.' },
+]
+
+const lifePhotos = [
+  { src: '/pictures/WhatsApp Image 2026-07-17 at 10.02.00 PM.jpeg', alt: 'Confidence grows here', caption: 'Confidence grows here' },
+  { src: '/pictures/WhatsApp Image 2026-07-17 at 10.02.01 PM (2).jpeg', alt: 'Learning by doing', caption: 'Learning by doing' },
+  { src: '/pictures/WhatsApp Image 2026-07-17 at 10.02.01 PM (4).jpeg', alt: 'Curious every day', caption: 'Curious every day' },
+  { src: '/pictures/WhatsApp Image 2026-07-17 at 10.02.02 PM (1).jpeg', alt: 'Joy in every lesson', caption: 'Joy in every lesson' },
+  { src: '/pictures/WhatsApp Image 2026-07-17 at 10.02.01 PM.jpeg', alt: 'Friends who grow together', caption: 'Friends who grow together' },
+  { src: '/pictures/WhatsApp Image 2026-07-17 at 10.02.02 PM.jpeg', alt: 'Growing together', caption: 'Growing together' },
+]
+
+export default function SchoolPage() {
+  return (
+    <>
+      {/* ── HERO ── */}
+      <section className="pt-28 pb-16 bg-gradient-to-b from-[#070c18] to-[#0a0f1e]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+            <div>
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Strong Tower School</p>
+              <h1 className="text-5xl md:text-6xl font-bold text-white mb-5 leading-tight">
+                Big futures begin with{' '}
+                <em className="not-italic text-[#d4a843]">joyful learning.</em>
+              </h1>
+              <p className="text-gray-400 text-lg leading-relaxed mb-8">
+                We help children grow in knowledge, confidence, character, and faith within a caring community that sees the potential in every learner.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link
+                  href="/#contact"
+                  className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-7 py-3.5 rounded-xl transition-all hover:scale-105"
+                >
+                  Ask About Admission
+                </Link>
+                <Link href="#school-life" className="border border-white/20 hover:border-white text-white font-semibold px-7 py-3.5 rounded-xl transition-all">
+                  Explore School Life ↓
+                </Link>
+              </div>
+            </div>
+            <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
+              <Image
+                src="/pictures/WhatsApp Image 2026-07-01 at 12.53.23 AM.jpeg"
+                alt="Children and members of the Strong Tower community gathered together"
+                fill
+                className="object-cover"
+                priority
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1e]/50 to-transparent" />
+              <div className="absolute bottom-4 left-4 text-white text-sm font-medium">A place to learn and belong</div>
+            </div>
+          </div>
+
+          {/* Facts strip */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
+            {[
+              { val: '8:00 AM', label: 'School begins' },
+              { val: '3:30 PM', label: 'School closes' },
+              { val: 'Every child', label: 'Known and encouraged' },
+              { val: 'Faith + learning', label: 'Growing together' },
+            ].map(({ val, label }) => (
+              <div key={label} className="bg-white/4 border border-white/8 rounded-xl px-5 py-4 text-center">
+                <p className="text-white font-bold">{val}</p>
+                <p className="text-gray-400 text-xs mt-0.5">{label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── APPROACH ── */}
+      <section className="py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-14">
+            <div>
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Our approach</p>
+              <h2 className="text-4xl font-bold text-white">Education that shapes the whole child.</h2>
+            </div>
+            <div className="space-y-4 text-gray-400 leading-relaxed text-sm pt-2">
+              <p>
+                Strong Tower School combines purposeful teaching with encouragement, creativity, responsibility, and Christian character. Children are supported to ask questions, work together, and become confident in who they are.
+              </p>
+              <p>
+                Our school community partners with families so every learner can make steady progress and enjoy the journey.
+              </p>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {values.map(({ n, title, desc }) => (
+              <div key={n} className="bg-[#111827] border border-white/8 rounded-2xl p-8 hover:border-[#d4a843]/30 hover:-translate-y-1 transition-all">
+                <span className="text-4xl font-black text-[#d4a843]/30 block mb-5">{n}</span>
+                <h3 className="text-white font-bold text-xl mb-2">{title}</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── SCHOOL LIFE ── */}
+      <section id="school-life" className="py-24 bg-[#070c18]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div>
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">A day at Strong Tower</p>
+              <h2 className="text-4xl font-bold text-white">School life is full of discovery.</h2>
+            </div>
+            <p className="text-gray-400 max-w-sm text-sm leading-relaxed">
+              From focused lessons to friendships, creativity, and celebration, every day gives children new ways to grow.
+            </p>
+          </div>
+
+          {/* Green Day feature */}
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 mb-8">
+            <div className="lg:col-span-3 relative rounded-2xl overflow-hidden aspect-[16/10]">
+              <Image
+                src="/pictures/WhatsApp Image 2026-07-17 at 10.02.02 PM.jpeg"
+                alt="A smiling Strong Tower School student taking part in Green Day"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 60vw"
+              />
+              <figcaption className="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm text-white text-xs px-3 py-1.5 rounded-full border border-white/20">
+                Green Day at Strong Tower
+              </figcaption>
+            </div>
+            <div className="lg:col-span-2 bg-[#111827] border border-white/8 rounded-2xl p-8 flex flex-col justify-center">
+              <span className="text-3xl mb-4 block">✦</span>
+              <p className="text-xs text-gray-400 uppercase tracking-widest mb-2">Learning beyond the classroom</p>
+              <h3 className="text-white font-bold text-2xl mb-3">Growing a love for nature, healthy food, and one another.</h3>
+              <p className="text-gray-400 text-sm leading-relaxed mb-6">
+                Our Green Day activity turned learning into a celebration — full of colour, curiosity, and confident young voices.
+              </p>
+              <Link href="/#contact" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-6 py-3 rounded-xl inline-block w-fit transition-all">
+                Ask About Admissions
+              </Link>
+            </div>
+          </div>
+
+          {/* Photo grid */}
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+            {lifePhotos.map(({ src, alt, caption }) => (
+              <div key={src} className="relative rounded-xl overflow-hidden aspect-square group">
+                <Image
+                  src={src}
+                  alt={alt}
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 50vw, 33vw"
+                />
+                <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-3">
+                  <span className="text-white text-xs font-medium">{caption}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── PROGRAMS ── */}
+      <section className="py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-14">
+            <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">What children experience</p>
+            <h2 className="text-4xl font-bold text-white">More than lessons.</h2>
+          </div>
+          <div className="space-y-4">
+            {programs.map(({ tag, title, desc }) => (
+              <div key={tag} className="flex flex-col sm:flex-row gap-6 items-start bg-[#111827] border border-white/8 rounded-2xl p-8 hover:border-[#d4a843]/30 transition-all group">
+                <div className="bg-[#d4a843]/10 border border-[#d4a843]/30 text-[#d4a843] font-bold px-4 py-1.5 rounded-full text-sm shrink-0 group-hover:bg-[#d4a843] group-hover:text-[#0a0f1e] transition-all">
+                  {tag}
+                </div>
+                <div>
+                  <h3 className="text-white font-bold text-xl mb-2">{title}</h3>
+                  <p className="text-gray-400 text-sm leading-relaxed">{desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── CTA ── */}
+      <section className="py-24 bg-gradient-to-b from-[#070c18] to-[#0a0f1e] text-center">
+        <div className="max-w-2xl mx-auto px-4">
+          <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Take the next step</p>
+          <h2 className="text-4xl font-bold text-white mb-4">Come and see your child&apos;s future take shape.</h2>
+          <p className="text-gray-400 leading-relaxed mb-8">
+            Contact our team to ask about admission, school visits, or the right next step for your family.
+          </p>
+          <Link href="/#contact" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-8 py-4 rounded-xl inline-block transition-all hover:scale-105">
+            Enquire About Strong Tower School
+          </Link>
+        </div>
+      </section>
+    </>
+  )
+}
