@@ -1,14 +1,13 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-background: #0a0f1e;
-  --color-foreground: #f8fafc;
-  --color-gold: #d4a843;
-  --color-gold-hover: #b8912e;
-  --color-gold-light: #f0d080;
-  --color-dark-card: #111827;
-  --color-dark-nav: #070c18;
-  --color-muted: #9ca3af;
+  --color-background: #f8f9fa;
+  --color-foreground: #14213d;
+  --color-azure: #0096c7;
+  --color-marigold: #ffb703;
+  --color-navy: #14213d;
+  --color-alabaster: #f8f9fa;
+  --color-muted: #64748b;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -22,21 +21,21 @@ html {
 }
 
 body {
-  background: #0a0f1e;
-  color: #f8fafc;
+  background: #f8f9fa;
+  color: #14213d;
   font-family: var(--font-geist-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: #d4a843;
-  color: #0a0f1e;
+  background: #ffb703;
+  color: #14213d;
 }
 
 /* scrollbar */
 ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #0a0f1e; }
-::-webkit-scrollbar-thumb { background: #d4a843; border-radius: 3px; }
+::-webkit-scrollbar-track { background: #f8f9fa; }
+::-webkit-scrollbar-thumb { background: #0096c7; border-radius: 3px; }
 
 /* Animations */
 @keyframes fade-up {

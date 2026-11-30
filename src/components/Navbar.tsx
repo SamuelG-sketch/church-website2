@@ -14,6 +14,23 @@ const links = [
   { href: '/#contact', label: 'Visit Us' },
 ]
 
+function linkStyle(href: string, pathname: string) {
+  const active = pathname === href
+  if (href === '/school') {
+    return active
+      ? 'bg-[#0096C7] text-white'
+      : 'text-[#14213D] hover:bg-[#0096C7]/10 hover:text-[#007DA4]'
+  }
+  if (href === '/church') {
+    return active
+      ? 'bg-[#FFB703] text-[#14213D]'
+      : 'text-[#14213D] hover:bg-[#FFB703]/20'
+  }
+  return active
+    ? 'bg-[#14213D] text-white'
+    : 'text-[#14213D] hover:bg-[#14213D]/5'
+}
+
 export default function Navbar() {
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
@@ -25,20 +42,18 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  useEffect(() => { setOpen(false) }, [pathname])
-
   if (pathname.startsWith('/admin')) return null
 
   return (
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-[#070c18]/95 backdrop-blur-md shadow-lg shadow-black/30' : 'bg-transparent'
+        scrolled ? 'bg-white/95 backdrop-blur-md shadow-md shadow-[#14213D]/10' : 'bg-white/90 backdrop-blur-md'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
         {/* Brand */}
         <Link href="/" className="flex items-center gap-3 group shrink-0">
-          <div className="relative w-10 h-10 rounded-full overflow-hidden ring-2 ring-[#d4a843]/30 group-hover:ring-[#d4a843] transition-all">
+          <div className="relative w-10 h-10 rounded-full overflow-hidden ring-2 ring-[#FFB703]/50 group-hover:ring-[#FFB703] transition-all">
             <Image
               src="/pictures/strong-tower-logo.jpeg"
               alt="Strong Tower of Zion"
@@ -48,8 +63,8 @@ export default function Navbar() {
             />
           </div>
           <div className="leading-tight">
-            <p className="text-white font-bold text-sm leading-none">Strong Tower of Zion</p>
-            <p className="text-[#d4a843] text-xs">Healing Center</p>
+            <p className="text-[#14213D] font-bold text-sm leading-none">Strong Tower of Zion</p>
+            <p className="text-[#0096C7] text-xs">Healing Center</p>
           </div>
         </Link>
 
@@ -59,11 +74,8 @@ export default function Navbar() {
             <Link
               key={href}
               href={href}
-              className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                pathname === href
-                  ? 'text-[#d4a843]'
-                  : 'text-gray-300 hover:text-white hover:bg-white/5'
-              }`}
+              onClick={() => setOpen(false)}
+              className={`px-4 py-2 rounded-lg text-sm font-medium transition-colors ${linkStyle(href, pathname)}`}
             >
               {label}
             </Link>
@@ -72,7 +84,7 @@ export default function Navbar() {
 
         {/* Mobile toggle */}
         <button
-          className="md:hidden text-white p-2 rounded-lg hover:bg-white/10 transition"
+          className="md:hidden text-[#14213D] p-2 rounded-lg hover:bg-[#14213D]/5 transition"
           onClick={() => setOpen(o => !o)}
           aria-label="Toggle menu"
         >
@@ -82,16 +94,13 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden bg-[#070c18]/98 backdrop-blur-md border-t border-white/5 px-4 py-4 flex flex-col gap-1">
+        <div className="md:hidden bg-white border-t border-[#14213D]/10 px-4 py-4 flex flex-col gap-1">
           {links.map(({ href, label }) => (
             <Link
               key={href}
               href={href}
-              className={`px-4 py-3 rounded-lg text-sm font-medium transition-colors ${
-                pathname === href
-                  ? 'text-[#d4a843] bg-[#d4a843]/10'
-                  : 'text-gray-300 hover:text-white hover:bg-white/5'
-              }`}
+              onClick={() => setOpen(false)}
+              className={`px-4 py-3 rounded-lg text-sm font-medium transition-colors ${linkStyle(href, pathname)}`}
             >
               {label}
             </Link>

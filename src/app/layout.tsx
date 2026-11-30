@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     default: 'Strong Tower of Zion Healing Center',
     template: '%s | Strong Tower of Zion',
   },
-  description: 'Strong Tower of Zion Healing Center — serving Kira through healing ministry and a school for vulnerable children.',
+  description: 'Strong Tower of Zion Healing Center — serving Kira through healing ministry and Uprising Leaders.',
   metadataBase: new URL('https://strongtowerofzion.org'),
   openGraph: {
     siteName: 'Strong Tower of Zion',
@@ -28,11 +28,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${geist.variable} scroll-smooth`}>
-      <body className="bg-[#0a0f1e] text-white antialiased min-h-screen flex flex-col">
+      <body className="bg-[#F8F9FA] text-[#14213D] antialiased min-h-screen flex flex-col">
         <Toaster
           position="top-center"
           toastOptions={{
-            style: { background: '#111827', color: '#fff', border: '1px solid #d4a843' },
+            style: { background: '#14213D', color: '#FFFFFF', border: '1px solid #FFB703' },
           }}
         />
         <Navbar />

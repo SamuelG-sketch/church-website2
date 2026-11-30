@@ -5,7 +5,7 @@ import { submitEnquiry } from '@/app/actions'
 import toast from 'react-hot-toast'
 
 const interests = [
-  'Support the Vulnerable Children’s School',
+  'Support Uprising Leaders',
   'Visiting the church',
   'Prayer and pastoral care',
   'Serving or volunteering',

@@ -3,8 +3,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Vulnerable Children’s School',
-  description: 'Learn about the running school in Kira supporting vulnerable children, orphans, and children in need.',
+  title: 'Uprising Leaders',
+  description: 'Learn about the running Uprising Leaders school in Kira.',
 }
 
 const values = [
@@ -32,7 +32,7 @@ export default function SchoolPage() {
   return (
     <>
       {/* ── HERO ── */}
-      <section className="pt-28 pb-16 bg-gradient-to-b from-[#070c18] to-[#0a0f1e]">
+      <section className="pt-28 pb-16 bg-[#F8F9FA]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
             <div>
@@ -43,22 +43,22 @@ export default function SchoolPage() {
                 height={128}
                 className="rounded-xl mb-5"
               />
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Vulnerable Children’s School</p>
-              <h1 className="text-5xl md:text-6xl font-bold text-white mb-5 leading-tight">
+              <p className="text-[#0096C7] text-xs font-semibold tracking-widest uppercase mb-3">Uprising Leaders</p>
+              <h1 className="text-5xl md:text-6xl font-bold text-[#14213D] mb-5 leading-tight">
                 Education, love, and{' '}
-                <em className="not-italic text-[#d4a843]">hope for every child.</em>
+                <em className="not-italic text-[#0096C7]">hope for every child.</em>
               </h1>
-              <p className="text-gray-400 text-lg leading-relaxed mb-8">
-                Already running in Kira, our school serves vulnerable children, orphans, and children in need. We are seeking support to help the school grow.
+              <p className="text-[#64748B] text-lg leading-relaxed mb-8">
+                Already running in Kira, Uprising Leaders provides education, love, and hope for every child. We are seeking support to help the school grow.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link
                   href="/church#support"
-                  className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-7 py-3.5 rounded-xl transition-all hover:scale-105"
+                  className="bg-[#FFB703] hover:bg-[#F5A900] text-[#14213D] font-bold px-7 py-3.5 rounded-xl transition-all hover:scale-105"
                 >
                   Support the School
                 </Link>
-                <Link href="#school-life" className="border border-white/20 hover:border-white text-white font-semibold px-7 py-3.5 rounded-xl transition-all">
+                <Link href="#school-life" className="border border-[#0096C7]/30 hover:border-[#0096C7] text-[#14213D] font-semibold px-7 py-3.5 rounded-xl transition-all">
                   Explore School Life ↓
                 </Link>
               </div>
@@ -72,7 +72,7 @@ export default function SchoolPage() {
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1e]/50 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#14213D]/55 to-transparent" />
               <div className="absolute bottom-4 left-4 text-white text-sm font-medium">A place to learn and belong</div>
             </div>
           </div>
@@ -85,9 +85,9 @@ export default function SchoolPage() {
               { val: 'Love + hope', label: 'A caring school community' },
               { val: 'Growing', label: 'Support is needed to expand' },
             ].map(({ val, label }) => (
-              <div key={label} className="bg-white/4 border border-white/8 rounded-xl px-5 py-4 text-center">
-                <p className="text-white font-bold">{val}</p>
-                <p className="text-gray-400 text-xs mt-0.5">{label}</p>
+              <div key={label} className="bg-white border border-[#14213D]/10 rounded-xl px-5 py-4 text-center">
+                <p className="text-[#14213D] font-bold">{val}</p>
+                <p className="text-[#64748B] text-xs mt-0.5">{label}</p>
               </div>
             ))}
           </div>
@@ -99,12 +99,12 @@ export default function SchoolPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-14">
             <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Our approach</p>
-              <h2 className="text-4xl font-bold text-white">Education that shapes the whole child.</h2>
+              <p className="text-[#0096C7] text-xs font-semibold tracking-widest uppercase mb-2">Our approach</p>
+              <h2 className="text-4xl font-bold text-[#14213D]">Education that shapes the whole child.</h2>
             </div>
-            <div className="space-y-4 text-gray-400 leading-relaxed text-sm pt-2">
+            <div className="space-y-4 text-[#64748B] leading-relaxed text-sm pt-2">
               <p>
-                By the grace of God, the school has already started to provide education, love, and hope to vulnerable children in Kira, including orphans and children in need.
+                By the grace of God, Uprising Leaders has already started to provide education, love, and hope to children in Kira.
               </p>
               <p>
                 Partners can help the running school grow by supporting scholastic materials, a feeding program, and additional classrooms.
@@ -113,10 +113,10 @@ export default function SchoolPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {values.map(({ n, title, desc }) => (
-              <div key={n} className="bg-[#111827] border border-white/8 rounded-2xl p-8 hover:border-[#d4a843]/30 hover:-translate-y-1 transition-all">
-                <span className="text-4xl font-black text-[#d4a843]/30 block mb-5">{n}</span>
-                <h3 className="text-white font-bold text-xl mb-2">{title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{desc}</p>
+              <div key={n} className="bg-white border border-[#14213D]/10 rounded-xl p-8 shadow-sm hover:border-[#0096C7]/40 hover:-translate-y-1 transition-all">
+                <span className="text-4xl font-black text-[#0096C7]/30 block mb-5">{n}</span>
+                <h3 className="text-[#14213D] font-bold text-xl mb-2">{title}</h3>
+                <p className="text-[#64748B] text-sm leading-relaxed">{desc}</p>
               </div>
             ))}
           </div>
@@ -124,24 +124,24 @@ export default function SchoolPage() {
       </section>
 
       {/* ── SCHOOL LIFE ── */}
-      <section id="school-life" className="py-24 bg-[#070c18]">
+      <section id="school-life" className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">A day at Strong Tower</p>
-              <h2 className="text-4xl font-bold text-white">School life is full of discovery.</h2>
+              <p className="text-[#0096C7] text-xs font-semibold tracking-widest uppercase mb-2">A day at Strong Tower</p>
+              <h2 className="text-4xl font-bold text-[#14213D]">School life is full of discovery.</h2>
             </div>
-            <p className="text-gray-400 max-w-sm text-sm leading-relaxed">
+            <p className="text-[#64748B] max-w-sm text-sm leading-relaxed">
               From focused lessons to friendships, creativity, and celebration, every day gives children new ways to grow.
             </p>
           </div>
 
           {/* Green Day feature */}
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 mb-8">
-            <div className="lg:col-span-2 relative h-[520px] lg:h-[560px] rounded-2xl overflow-hidden bg-[#0a0f1e]">
+            <div className="lg:col-span-2 relative h-[520px] lg:h-[560px] rounded-xl overflow-hidden bg-[#F8F9FA]">
               <Image
                 src="/pictures/WhatsApp Image 2026-07-17 at 10.02.02 PM.jpeg"
-                alt="A student at the Vulnerable Children’s School taking part in Green Day"
+                alt="A Uprising Leaders student taking part in Green Day"
                 fill
                 className="object-contain"
                 sizes="(max-width: 1024px) 100vw, 40vw"
@@ -150,14 +150,14 @@ export default function SchoolPage() {
                 Green Day at Strong Tower
               </figcaption>
             </div>
-            <div className="lg:col-span-3 bg-[#111827] border border-white/8 rounded-2xl p-8 flex flex-col justify-center">
-              <span className="text-3xl mb-4 block">✦</span>
-              <p className="text-xs text-gray-400 uppercase tracking-widest mb-2">Learning beyond the classroom</p>
-              <h3 className="text-white font-bold text-2xl mb-3">Growing a love for nature, healthy food, and one another.</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-6">
+            <div className="lg:col-span-3 bg-[#F8F9FA] border border-[#14213D]/10 rounded-xl p-8 flex flex-col justify-center">
+              <span className="text-3xl mb-4 block text-[#0096C7]">✦</span>
+              <p className="text-xs text-[#0096C7] uppercase tracking-widest mb-2">Learning beyond the classroom</p>
+              <h3 className="text-[#14213D] font-bold text-2xl mb-3">Growing a love for nature, healthy food, and one another.</h3>
+              <p className="text-[#64748B] text-sm leading-relaxed mb-6">
                 Our Green Day activity turned learning into a celebration — full of colour, curiosity, and confident young voices.
               </p>
-              <Link href="/church#support" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-6 py-3 rounded-xl inline-block w-fit transition-all">
+              <Link href="/church#support" className="bg-[#FFB703] hover:bg-[#F5A900] text-[#14213D] font-bold px-6 py-3 rounded-xl inline-block w-fit transition-all">
                 Support the School
               </Link>
             </div>
@@ -187,18 +187,18 @@ export default function SchoolPage() {
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-14">
-            <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">What children experience</p>
-            <h2 className="text-4xl font-bold text-white">More than lessons.</h2>
+            <p className="text-[#0096C7] text-xs font-semibold tracking-widest uppercase mb-2">What children experience</p>
+            <h2 className="text-4xl font-bold text-[#14213D]">More than lessons.</h2>
           </div>
           <div className="space-y-4">
             {programs.map(({ tag, title, desc }) => (
-              <div key={tag} className="flex flex-col sm:flex-row gap-6 items-start bg-[#111827] border border-white/8 rounded-2xl p-8 hover:border-[#d4a843]/30 transition-all group">
-                <div className="bg-[#d4a843]/10 border border-[#d4a843]/30 text-[#d4a843] font-bold px-4 py-1.5 rounded-full text-sm shrink-0 group-hover:bg-[#d4a843] group-hover:text-[#0a0f1e] transition-all">
+              <div key={tag} className="flex flex-col sm:flex-row gap-6 items-start bg-white border border-[#14213D]/10 rounded-xl p-8 shadow-sm hover:border-[#0096C7]/40 transition-all group">
+                <div className="bg-[#0096C7]/10 border border-[#0096C7]/30 text-[#007DA4] font-bold px-4 py-1.5 rounded-full text-sm shrink-0 group-hover:bg-[#0096C7] group-hover:text-white transition-all">
                   {tag}
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-xl mb-2">{title}</h3>
-                  <p className="text-gray-400 text-sm leading-relaxed">{desc}</p>
+                  <h3 className="text-[#14213D] font-bold text-xl mb-2">{title}</h3>
+                  <p className="text-[#64748B] text-sm leading-relaxed">{desc}</p>
                 </div>
               </div>
             ))}
@@ -207,15 +207,15 @@ export default function SchoolPage() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-24 bg-gradient-to-b from-[#070c18] to-[#0a0f1e] text-center">
+      <section className="py-24 bg-[#14213D] text-center">
         <div className="max-w-2xl mx-auto px-4">
-          <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Take the next step</p>
-          <h2 className="text-4xl font-bold text-white mb-4">Help vulnerable children learn and grow.</h2>
-          <p className="text-gray-400 leading-relaxed mb-8">
+          <p className="text-[#FFB703] text-xs font-semibold tracking-widest uppercase mb-3">Take the next step</p>
+          <h2 className="text-4xl font-bold text-white mb-4">Help Uprising Leaders learn and grow.</h2>
+          <p className="text-gray-300 leading-relaxed mb-8">
             Partner with us to provide scholastic materials, meals, and classrooms for the children we serve.
           </p>
-          <Link href="/church#support" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-8 py-4 rounded-xl inline-block transition-all hover:scale-105">
-            Support the Vulnerable Children’s School
+          <Link href="/church#support" className="bg-[#FFB703] hover:bg-[#F5A900] text-[#14213D] font-bold px-8 py-4 rounded-xl inline-block transition-all hover:scale-105">
+            Support Uprising Leaders
           </Link>
         </div>
       </section>

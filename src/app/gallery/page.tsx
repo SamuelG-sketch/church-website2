@@ -1,4 +1,5 @@
 import { Suspense } from 'react'
+import Link from 'next/link'
 import { createClient } from '@/lib/supabase/server'
 import GalleryClient from './GalleryClient'
 import type { Metadata } from 'next'
@@ -6,7 +7,7 @@ import type { MediaPost } from '@/lib/types'
 
 export const metadata: Metadata = {
   title: 'Gallery',
-  description: 'Photos and videos from Strong Tower of Zion Healing Center and its school for vulnerable children.',
+  description: 'Photos and videos from Strong Tower of Zion Healing Center and Uprising Leaders.',
 }
 
 // Fallback static photos for when Supabase is not yet configured
@@ -82,14 +83,14 @@ export default function GalleryPage() {
             <div>
               <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Come and belong</p>
               <h2 className="text-3xl font-bold text-white">Your story can begin here.</h2>
-              <p className="text-gray-400 text-sm mt-2">Join us for Sunday worship or learn more about the Vulnerable Children’s School.</p>
+              <p className="text-gray-400 text-sm mt-2">Join us for Sunday worship or learn more about Uprising Leaders.</p>
             </div>
-            <a
+            <Link
               href="/#contact"
               className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-8 py-4 rounded-xl inline-block transition-all hover:scale-105 shrink-0"
             >
               Plan Your Visit
-            </a>
+            </Link>
           </div>
         </div>
       </section>

@@ -5,7 +5,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Strong Tower of Zion Healing Center',
-  description: 'Strong Tower of Zion Healing Center serves Kira, Uganda through healing ministry and a school for vulnerable children.',
+  description: 'Strong Tower of Zion Healing Center serves Kira, Uganda through healing ministry and Uprising Leaders.',
 }
 
 const galleryImages = [
@@ -21,56 +21,56 @@ export default function HomePage() {
   return (
     <>
       {/* ── HERO ── */}
-      <section className="relative min-h-screen flex items-center overflow-hidden">
+      <section className="relative min-h-screen flex items-center overflow-hidden bg-[#F8F9FA]">
         {/* Background glows */}
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#d4a843]/10 rounded-full blur-3xl animate-glow" />
-          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-blue-900/20 rounded-full blur-3xl animate-glow" style={{ animationDelay: '2s' }} />
+          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#FFB703]/10 rounded-full blur-3xl animate-glow" />
+          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-[#0096C7]/10 rounded-full blur-3xl animate-glow" style={{ animationDelay: '2s' }} />
         </div>
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Copy */}
           <div className="animate-fade-up">
-            <p className="text-[#d4a843] text-sm font-semibold tracking-widest uppercase mb-4">
+            <p className="text-[#0096C7] text-sm font-semibold tracking-widest uppercase mb-4">
               A refuge of faith, healing, and hope.
             </p>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-white mb-6">
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-[#14213D] mb-6">
               A strong tower.<br />
-              <span className="text-[#d4a843]">Healing through Jesus.</span>
+              <span className="text-[#0096C7]">Healing through Jesus.</span>
             </h1>
-            <p className="text-gray-400 text-lg leading-relaxed mb-8 max-w-lg">
-              Strong Tower of Zion Healing Center serves the Kira community through the power of Jesus Christ and care for vulnerable children.
+            <p className="text-[#64748B] text-lg leading-relaxed mb-8 max-w-lg">
+              Strong Tower of Zion Healing Center serves the Kira community through the power of Jesus Christ and support for Uprising Leaders.
             </p>
             <div className="flex flex-wrap gap-3 mb-10">
               <Link
                 href="/church#support"
-                className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-7 py-3.5 rounded-xl transition-all duration-200 hover:scale-105"
+                className="bg-[#FFB703] hover:bg-[#F5A900] text-[#14213D] font-bold px-7 py-3.5 rounded-xl transition-all duration-200 hover:scale-105"
               >
                 Support the School
               </Link>
               <Link
                 href="/church"
-                className="border border-white/20 hover:border-[#d4a843] text-white hover:text-[#d4a843] font-semibold px-7 py-3.5 rounded-xl transition-all duration-200"
+                className="border border-[#0096C7]/30 hover:border-[#0096C7] text-[#14213D] hover:text-[#007DA4] font-semibold px-7 py-3.5 rounded-xl transition-all duration-200"
               >
                 About the Church →
               </Link>
             </div>
             {/* Quick info */}
             <div className="flex flex-wrap gap-6">
-              <div className="bg-white/5 rounded-xl px-5 py-3 border border-white/10">
-                <p className="text-white font-bold">Kira Division</p>
-                <p className="text-gray-400 text-sm">Wakiso District, Uganda</p>
+              <div className="bg-white rounded-xl px-5 py-3 border border-[#14213D]/10 shadow-sm">
+                <p className="text-[#14213D] font-bold">Kira Division</p>
+                <p className="text-[#64748B] text-sm">Wakiso District, Uganda</p>
               </div>
-              <div className="bg-white/5 rounded-xl px-5 py-3 border border-white/10">
-                <p className="text-white font-bold">Sunday · 8:30 AM – 1:30 PM</p>
-                <p className="text-gray-400 text-sm">Morning and second services</p>
+              <div className="bg-white rounded-xl px-5 py-3 border border-[#14213D]/10 shadow-sm">
+                <p className="text-[#14213D] font-bold">Sunday · 8:30 AM – 1:30 PM</p>
+                <p className="text-[#64748B] text-sm">Morning and second services</p>
               </div>
             </div>
           </div>
 
           {/* Hero image */}
           <div className="animate-fade-up-delay relative">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/50 ring-1 ring-white/10">
+            <div className="relative rounded-xl overflow-hidden shadow-xl shadow-[#14213D]/15 ring-1 ring-[#14213D]/10">
               <Image
                 src="/pictures/WhatsApp Image 2026-07-01 at 12.53.23 AM.jpeg"
                 alt="Members and children of Strong Tower of Zion gathered together"
@@ -86,10 +86,10 @@ export default function HomePage() {
               </div>
             </div>
             {/* Floating badges */}
-            <div className="absolute -top-4 -left-4 bg-[#d4a843] text-[#0a0f1e] text-xs font-bold px-4 py-2 rounded-full shadow-lg">
+            <div className="absolute -top-4 -left-4 bg-[#FFB703] text-[#14213D] text-xs font-bold px-4 py-2 rounded-full shadow-lg">
               ✦ A place of faith & purpose
             </div>
-            <div className="absolute -bottom-4 -right-4 bg-[#111827] text-white text-xs font-semibold px-4 py-2 rounded-full border border-white/10 shadow-lg">
+            <div className="absolute -bottom-4 -right-4 bg-[#14213D] text-white text-xs font-semibold px-4 py-2 rounded-full border border-white/10 shadow-lg">
               ♥ Everyone is welcome
             </div>
           </div>
@@ -143,28 +143,28 @@ export default function HomePage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1e]/60 to-transparent" />
               <div className="absolute bottom-4 left-4 bg-[#d4a843] text-[#0a0f1e] text-xs font-bold px-3 py-1.5 rounded-full">
-                Vulnerable Children’s School
+                Uprising Leaders
               </div>
             </div>
             <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Vulnerable Children’s School</p>
-              <h2 className="text-4xl font-bold text-white mb-4">A school already running in Kira.</h2>
-              <p className="text-gray-400 leading-relaxed mb-6">
+              <p className="text-[#0096C7] text-xs font-semibold tracking-widest uppercase mb-3">Uprising Leaders</p>
+              <h2 className="text-4xl font-bold text-[#14213D] mb-4">A school already running in Kira.</h2>
+              <p className="text-[#64748B] leading-relaxed mb-6">
                 The school provides education, love, and hope to orphans and needy children. Support is needed for scholastic materials, feeding, and classrooms.
               </p>
               <ul className="space-y-2 mb-8">
-                {['The school is already started and running', 'Serving vulnerable children in Kira', 'Growing with partner support'].map(item => (
-                  <li key={item} className="flex items-center gap-3 text-sm text-gray-300">
-                    <span className="w-5 h-5 rounded-full bg-[#d4a843]/20 text-[#d4a843] flex items-center justify-center text-xs font-bold flex-shrink-0">✓</span>
+                {['The school is already started and running', 'Uprising Leaders is growing in Kira', 'Growing with partner support'].map(item => (
+                  <li key={item} className="flex items-center gap-3 text-sm text-[#475569]">
+                    <span className="w-5 h-5 rounded-full bg-[#0096C7]/10 text-[#007DA4] flex items-center justify-center text-xs font-bold flex-shrink-0">✓</span>
                     {item}
                   </li>
                 ))}
               </ul>
               <div className="flex flex-wrap gap-3">
-                <Link href="/church#support" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-6 py-3 rounded-xl transition-all">
+                <Link href="/church#support" className="bg-[#FFB703] hover:bg-[#F5A900] text-[#14213D] font-bold px-6 py-3 rounded-xl transition-all">
                   Support the School
                 </Link>
-                <Link href="/gallery" className="text-[#d4a843] hover:text-white font-semibold px-6 py-3 transition-colors">
+                <Link href="/gallery" className="text-[#007DA4] hover:text-[#0096C7] font-semibold px-6 py-3 transition-colors">
                   See our gallery →
                 </Link>
               </div>
@@ -229,10 +229,10 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Ministry in motion</p>
-              <h2 className="text-4xl font-bold text-white">Our story in pictures</h2>
+              <p className="text-[#0096C7] text-xs font-semibold tracking-widest uppercase mb-2">Ministry in motion</p>
+              <h2 className="text-4xl font-bold text-[#14213D]">Our story in pictures</h2>
             </div>
-            <Link href="/gallery" className="text-[#d4a843] hover:text-white font-semibold text-sm transition-colors shrink-0">
+            <Link href="/gallery" className="text-[#007DA4] hover:text-[#0096C7] font-semibold text-sm transition-colors shrink-0">
               View full gallery →
             </Link>
           </div>

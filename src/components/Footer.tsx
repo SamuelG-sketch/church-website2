@@ -9,16 +9,16 @@ async function CopyrightYear() {
 
 export default function Footer() {
   return (
-    <footer className="bg-[#070c18] border-t border-white/5 pt-16 pb-8">
+    <footer className="bg-[#14213D] border-t border-white/10 pt-16 pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-9 h-9 rounded-full bg-[#d4a843] flex items-center justify-center font-bold text-[#0a0f1e] text-sm">ST</div>
+              <div className="w-9 h-9 rounded-full bg-[#FFB703] flex items-center justify-center font-bold text-[#14213D] text-sm">ST</div>
               <div>
                 <p className="text-white font-bold text-sm leading-none">Strong Tower of Zion</p>
-                <p className="text-[#d4a843] text-xs">Healing Center</p>
+                <p className="text-[#FFB703] text-xs">Healing Center</p>
               </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
@@ -38,7 +38,7 @@ export default function Footer() {
                 { href: '/admin', label: 'Admin' },
               ].map(({ href, label }) => (
                 <li key={href}>
-                  <Link href={href} className="text-gray-400 hover:text-[#d4a843] text-sm transition-colors">
+                  <Link href={href} className="text-gray-300 hover:text-[#FFB703] text-sm transition-colors">
                     {label}
                   </Link>
                 </li>
