@@ -6,7 +6,7 @@ import type { MediaPost } from '@/lib/types'
 
 export const metadata: Metadata = {
   title: 'Gallery',
-  description: 'Photos and videos from the life of Strong Tower of Zion Healing Ministries and School.',
+  description: 'Photos and videos from Strong Tower of Zion Healing Center and its school for vulnerable children.',
 }
 
 // Fallback static photos for when Supabase is not yet configured
@@ -82,7 +82,7 @@ export default function GalleryPage() {
             <div>
               <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Come and belong</p>
               <h2 className="text-3xl font-bold text-white">Your story can begin here.</h2>
-              <p className="text-gray-400 text-sm mt-2">Join us for Sunday worship or learn more about Strong Tower School.</p>
+              <p className="text-gray-400 text-sm mt-2">Join us for Sunday worship or learn more about the Vulnerable Children’s School.</p>
             </div>
             <a
               href="/#contact"

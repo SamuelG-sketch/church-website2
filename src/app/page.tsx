@@ -4,8 +4,8 @@ import ContactForm from '@/components/ContactForm'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Strong Tower of Zion Healing Ministries',
-  description: 'A welcoming home where children learn with confidence, families find belonging, and faith becomes a life of service.',
+  title: 'Strong Tower of Zion Healing Center',
+  description: 'Strong Tower of Zion Healing Center serves Kira, Uganda through healing ministry and a school for vulnerable children.',
 }
 
 const galleryImages = [
@@ -32,38 +32,38 @@ export default function HomePage() {
           {/* Copy */}
           <div className="animate-fade-up">
             <p className="text-[#d4a843] text-sm font-semibold tracking-widest uppercase mb-4">
-              One community. A lifetime of purpose.
+              A refuge of faith, healing, and hope.
             </p>
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-white mb-6">
-              Growing minds.<br />
-              <span className="text-[#d4a843]">Strengthening faith.</span>
+              A strong tower.<br />
+              <span className="text-[#d4a843]">Healing through Jesus.</span>
             </h1>
             <p className="text-gray-400 text-lg leading-relaxed mb-8 max-w-lg">
-              A welcoming home where children learn with confidence, families find belonging, and faith becomes a life of service.
+              Strong Tower of Zion Healing Center serves the Kira community through the power of Jesus Christ and care for vulnerable children.
             </p>
             <div className="flex flex-wrap gap-3 mb-10">
               <Link
-                href="/school"
+                href="/church#support"
                 className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-7 py-3.5 rounded-xl transition-all duration-200 hover:scale-105"
               >
-                Explore Our School
+                Support the School
               </Link>
               <Link
                 href="/church"
                 className="border border-white/20 hover:border-[#d4a843] text-white hover:text-[#d4a843] font-semibold px-7 py-3.5 rounded-xl transition-all duration-200"
               >
-                Plan a Sunday Visit →
+                About the Church →
               </Link>
             </div>
             {/* Quick info */}
             <div className="flex flex-wrap gap-6">
               <div className="bg-white/5 rounded-xl px-5 py-3 border border-white/10">
-                <p className="text-white font-bold">8:00 AM – 3:30 PM</p>
-                <p className="text-gray-400 text-sm">School Hours</p>
+                <p className="text-white font-bold">Kira Division</p>
+                <p className="text-gray-400 text-sm">Wakiso District, Uganda</p>
               </div>
               <div className="bg-white/5 rounded-xl px-5 py-3 border border-white/10">
-                <p className="text-white font-bold">Sunday · 10:00 AM</p>
-                <p className="text-gray-400 text-sm">Worship Service</p>
+                <p className="text-white font-bold">Sunday · 8:30 AM – 1:30 PM</p>
+                <p className="text-gray-400 text-sm">Morning and second services</p>
               </div>
             </div>
           </div>
@@ -103,7 +103,7 @@ export default function HomePage() {
             <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Welcome home</p>
             <h2 className="text-4xl font-bold text-white mb-4">A place to learn, worship, and grow together.</h2>
             <p className="text-gray-400 leading-relaxed">
-              Strong Tower of Zion brings education and ministry under one shared mission: to nurture wise, compassionate people who know their purpose.
+              Founded on 1 June 2018, Strong Tower of Zion Healing Center is based in Kira Division, Wakiso District, Uganda.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -143,17 +143,17 @@ export default function HomePage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1e]/60 to-transparent" />
               <div className="absolute bottom-4 left-4 bg-[#d4a843] text-[#0a0f1e] text-xs font-bold px-3 py-1.5 rounded-full">
-                Strong Tower School
+                Vulnerable Children’s School
               </div>
             </div>
             <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Strong Tower School Ministry</p>
-              <h2 className="text-4xl font-bold text-white mb-4">Education that prepares the whole child.</h2>
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Vulnerable Children’s School</p>
+              <h2 className="text-4xl font-bold text-white mb-4">A school already running in Kira.</h2>
               <p className="text-gray-400 leading-relaxed mb-6">
-                From early years through secondary school, students are known, challenged, and encouraged. Our approach combines strong academics with character, creativity, and faith.
+                The school provides education, love, and hope to orphans and needy children. Support is needed for scholastic materials, feeding, and classrooms.
               </p>
               <ul className="space-y-2 mb-8">
-                {['Small classes and attentive teachers', 'Academic, arts, and sports programs', 'Safe, joyful, values-led learning'].map(item => (
+                {['The school is already started and running', 'Serving vulnerable children in Kira', 'Growing with partner support'].map(item => (
                   <li key={item} className="flex items-center gap-3 text-sm text-gray-300">
                     <span className="w-5 h-5 rounded-full bg-[#d4a843]/20 text-[#d4a843] flex items-center justify-center text-xs font-bold flex-shrink-0">✓</span>
                     {item}
@@ -161,8 +161,8 @@ export default function HomePage() {
                 ))}
               </ul>
               <div className="flex flex-wrap gap-3">
-                <Link href="/#contact" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-6 py-3 rounded-xl transition-all">
-                  Request Admission Info
+                <Link href="/church#support" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-6 py-3 rounded-xl transition-all">
+                  Support the School
                 </Link>
                 <Link href="/gallery" className="text-[#d4a843] hover:text-white font-semibold px-6 py-3 transition-colors">
                   See our gallery →
@@ -185,13 +185,13 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="order-2 lg:order-1">
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Zion Healing Ministries</p>
-              <h2 className="text-4xl font-bold text-white mb-4">Come as you are. Grow from where you are.</h2>
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Strong Tower of Zion Healing Center</p>
+              <h2 className="text-4xl font-bold text-white mb-4">Join us in worship, prayer, and service.</h2>
               <p className="text-gray-400 leading-relaxed mb-6">
-                Sunday is only the beginning. Worship with us, find a small group, help your children discover faith, and join meaningful work in our community.
+                Our weekly program includes worship, intercession, counseling, Bible study, and healing services in Kira.
               </p>
               <ul className="space-y-2 mb-8">
-                {['Warm, uplifting Sunday worship', 'Children, youth, and family ministries', 'Prayer, care, and community outreach'].map(item => (
+                {['Sunday services from 8:30 AM to 1:30 PM', 'Church departments for all ages', 'Healing, prayer, and Bible study'].map(item => (
                   <li key={item} className="flex items-center gap-3 text-sm text-gray-300">
                     <span className="w-5 h-5 rounded-full bg-[#d4a843]/20 text-[#d4a843] flex items-center justify-center text-xs font-bold flex-shrink-0">✓</span>
                     {item}
@@ -199,8 +199,8 @@ export default function HomePage() {
                 ))}
               </ul>
               <div className="flex flex-wrap gap-3">
-                <Link href="/#contact" className="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-6 py-3 rounded-xl transition-all">
-                  Plan Your Visit
+                <Link href="/church" className="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-6 py-3 rounded-xl transition-all">
+                  Church Profile & Schedule
                 </Link>
                 <Link href="/#contact" className="text-[#d4a843] font-semibold px-6 py-3 transition-colors hover:text-white">
                   Ask for prayer →
@@ -217,7 +217,7 @@ export default function HomePage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1e]/60 to-transparent" />
               <div className="absolute bottom-4 left-4 bg-white/10 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-white/20">
-                Every Sunday · 10:00 AM
+                Sunday · 8:30 AM – 1:30 PM
               </div>
             </div>
           </div>
@@ -266,14 +266,14 @@ export default function HomePage() {
                 Tell us what you are interested in and a member of our team will get in touch.
               </p>
               <div className="space-y-3 text-sm">
-                <a href="tel:+000123456789" className="flex items-center gap-3 text-gray-300 hover:text-[#d4a843] transition-colors">
-                  <span className="w-9 h-9 rounded-full bg-[#d4a843]/10 border border-[#d4a843]/30 flex items-center justify-center text-[#d4a843]">📞</span>
-                  +000 123 456 789
-                </a>
-                <a href="mailto:hello@strongtowerofzion.org" className="flex items-center gap-3 text-gray-300 hover:text-[#d4a843] transition-colors">
-                  <span className="w-9 h-9 rounded-full bg-[#d4a843]/10 border border-[#d4a843]/30 flex items-center justify-center text-[#d4a843]">✉️</span>
-                  hello@strongtowerofzion.org
-                </a>
+                <p className="flex items-center gap-3 text-gray-300">
+                  <span className="w-9 h-9 rounded-full bg-[#d4a843]/10 border border-[#d4a843]/30 flex items-center justify-center text-[#d4a843]">⌖</span>
+                  Kira Division, Wakiso District, Uganda
+                </p>
+                <p className="flex items-center gap-3 text-gray-300">
+                  <span className="w-9 h-9 rounded-full bg-[#d4a843]/10 border border-[#d4a843]/30 flex items-center justify-center text-[#d4a843]">✦</span>
+                  Apostle Kabuye Swaibu and Pastor Hadijah Kabuye
+                </p>
               </div>
             </div>
             <ContactForm />

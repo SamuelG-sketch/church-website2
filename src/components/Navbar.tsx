@@ -49,7 +49,7 @@ export default function Navbar() {
           </div>
           <div className="leading-tight">
             <p className="text-white font-bold text-sm leading-none">Strong Tower of Zion</p>
-            <p className="text-[#d4a843] text-xs">Healing Ministries</p>
+            <p className="text-[#d4a843] text-xs">Healing Center</p>
           </div>
         </Link>
 

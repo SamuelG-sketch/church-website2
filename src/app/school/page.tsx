@@ -3,8 +3,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'School',
-  description: 'Discover Strong Tower School, where children grow in confidence, character, knowledge, and faith.',
+  title: 'Vulnerable Children’s School',
+  description: 'Learn about the running school in Kira supporting vulnerable children, orphans, and children in need.',
 }
 
 const values = [
@@ -36,20 +36,27 @@ export default function SchoolPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
             <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Strong Tower School</p>
+              <Image
+                src="/pictures/logo/school-logo.jpeg"
+                alt="Land of Hope Junior School logo"
+                width={128}
+                height={128}
+                className="rounded-xl mb-5"
+              />
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Vulnerable Children’s School</p>
               <h1 className="text-5xl md:text-6xl font-bold text-white mb-5 leading-tight">
-                Big futures begin with{' '}
-                <em className="not-italic text-[#d4a843]">joyful learning.</em>
+                Education, love, and{' '}
+                <em className="not-italic text-[#d4a843]">hope for every child.</em>
               </h1>
               <p className="text-gray-400 text-lg leading-relaxed mb-8">
-                We help children grow in knowledge, confidence, character, and faith within a caring community that sees the potential in every learner.
+                Already running in Kira, our school serves vulnerable children, orphans, and children in need. We are seeking support to help the school grow.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link
-                  href="/#contact"
+                  href="/church#support"
                   className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-7 py-3.5 rounded-xl transition-all hover:scale-105"
                 >
-                  Ask About Admission
+                  Support the School
                 </Link>
                 <Link href="#school-life" className="border border-white/20 hover:border-white text-white font-semibold px-7 py-3.5 rounded-xl transition-all">
                   Explore School Life ↓
@@ -73,10 +80,10 @@ export default function SchoolPage() {
           {/* Facts strip */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
             {[
-              { val: '8:00 AM', label: 'School begins' },
-              { val: '3:30 PM', label: 'School closes' },
-              { val: 'Every child', label: 'Known and encouraged' },
-              { val: 'Faith + learning', label: 'Growing together' },
+              { val: 'Already running', label: 'Serving children in Kira' },
+              { val: 'Education', label: 'For orphans and needy children' },
+              { val: 'Love + hope', label: 'A caring school community' },
+              { val: 'Growing', label: 'Support is needed to expand' },
             ].map(({ val, label }) => (
               <div key={label} className="bg-white/4 border border-white/8 rounded-xl px-5 py-4 text-center">
                 <p className="text-white font-bold">{val}</p>
@@ -97,10 +104,10 @@ export default function SchoolPage() {
             </div>
             <div className="space-y-4 text-gray-400 leading-relaxed text-sm pt-2">
               <p>
-                Strong Tower School combines purposeful teaching with encouragement, creativity, responsibility, and Christian character. Children are supported to ask questions, work together, and become confident in who they are.
+                By the grace of God, the school has already started to provide education, love, and hope to vulnerable children in Kira, including orphans and children in need.
               </p>
               <p>
-                Our school community partners with families so every learner can make steady progress and enjoy the journey.
+                Partners can help the running school grow by supporting scholastic materials, a feeding program, and additional classrooms.
               </p>
             </div>
           </div>
@@ -131,27 +138,27 @@ export default function SchoolPage() {
 
           {/* Green Day feature */}
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 mb-8">
-            <div className="lg:col-span-3 relative rounded-2xl overflow-hidden aspect-[16/10]">
+            <div className="lg:col-span-2 relative h-[520px] lg:h-[560px] rounded-2xl overflow-hidden bg-[#0a0f1e]">
               <Image
                 src="/pictures/WhatsApp Image 2026-07-17 at 10.02.02 PM.jpeg"
-                alt="A smiling Strong Tower School student taking part in Green Day"
+                alt="A student at the Vulnerable Children’s School taking part in Green Day"
                 fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 60vw"
+                className="object-contain"
+                sizes="(max-width: 1024px) 100vw, 40vw"
               />
               <figcaption className="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm text-white text-xs px-3 py-1.5 rounded-full border border-white/20">
                 Green Day at Strong Tower
               </figcaption>
             </div>
-            <div className="lg:col-span-2 bg-[#111827] border border-white/8 rounded-2xl p-8 flex flex-col justify-center">
+            <div className="lg:col-span-3 bg-[#111827] border border-white/8 rounded-2xl p-8 flex flex-col justify-center">
               <span className="text-3xl mb-4 block">✦</span>
               <p className="text-xs text-gray-400 uppercase tracking-widest mb-2">Learning beyond the classroom</p>
               <h3 className="text-white font-bold text-2xl mb-3">Growing a love for nature, healthy food, and one another.</h3>
               <p className="text-gray-400 text-sm leading-relaxed mb-6">
                 Our Green Day activity turned learning into a celebration — full of colour, curiosity, and confident young voices.
               </p>
-              <Link href="/#contact" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-6 py-3 rounded-xl inline-block w-fit transition-all">
-                Ask About Admissions
+              <Link href="/church#support" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-6 py-3 rounded-xl inline-block w-fit transition-all">
+                Support the School
               </Link>
             </div>
           </div>
@@ -203,12 +210,12 @@ export default function SchoolPage() {
       <section className="py-24 bg-gradient-to-b from-[#070c18] to-[#0a0f1e] text-center">
         <div className="max-w-2xl mx-auto px-4">
           <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Take the next step</p>
-          <h2 className="text-4xl font-bold text-white mb-4">Come and see your child&apos;s future take shape.</h2>
+          <h2 className="text-4xl font-bold text-white mb-4">Help vulnerable children learn and grow.</h2>
           <p className="text-gray-400 leading-relaxed mb-8">
-            Contact our team to ask about admission, school visits, or the right next step for your family.
+            Partner with us to provide scholastic materials, meals, and classrooms for the children we serve.
           </p>
-          <Link href="/#contact" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-8 py-4 rounded-xl inline-block transition-all hover:scale-105">
-            Enquire About Strong Tower School
+          <Link href="/church#support" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-8 py-4 rounded-xl inline-block transition-all hover:scale-105">
+            Support the Vulnerable Children’s School
           </Link>
         </div>
       </section>

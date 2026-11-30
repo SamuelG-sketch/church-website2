@@ -9,10 +9,10 @@ const geist = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
 
 export const metadata: Metadata = {
   title: {
-    default: 'Strong Tower of Zion Healing Ministries',
+    default: 'Strong Tower of Zion Healing Center',
     template: '%s | Strong Tower of Zion',
   },
-  description: 'Strong Tower of Zion Healing Ministries — growing minds, strengthening faith, and serving families.',
+  description: 'Strong Tower of Zion Healing Center — serving Kira through healing ministry and a school for vulnerable children.',
   metadataBase: new URL('https://strongtowerofzion.org'),
   openGraph: {
     siteName: 'Strong Tower of Zion',

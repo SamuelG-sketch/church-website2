@@ -18,7 +18,7 @@ export default function Footer() {
               <div className="w-9 h-9 rounded-full bg-[#d4a843] flex items-center justify-center font-bold text-[#0a0f1e] text-sm">ST</div>
               <div>
                 <p className="text-white font-bold text-sm leading-none">Strong Tower of Zion</p>
-                <p className="text-[#d4a843] text-xs">Healing Ministries</p>
+                <p className="text-[#d4a843] text-xs">Healing Center</p>
               </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
@@ -50,23 +50,14 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold text-sm mb-4">Get in Touch</h4>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li>
-                <a href="tel:+000123456789" className="hover:text-[#d4a843] transition-colors">
-                  +000 123 456 789
-                </a>
-              </li>
-              <li>
-                <a href="mailto:hello@strongtowerofzion.org" className="hover:text-[#d4a843] transition-colors break-all">
-                  hello@strongtowerofzion.org
-                </a>
-              </li>
+              <li>Kira Division, Wakiso District, Uganda</li>
               <li className="pt-2">
-                <span className="text-xs text-gray-500">School Hours</span>
-                <p className="text-white font-medium">Mon–Fri · 8:00 AM – 3:30 PM</p>
+                <span className="text-xs text-gray-500">Lead Pastors</span>
+                <p className="text-white font-medium">Apostle Kabuye Swaibu and Pastor Hadijah Kabuye</p>
               </li>
               <li>
-                <span className="text-xs text-gray-500">Sunday Worship</span>
-                <p className="text-white font-medium">10:00 AM</p>
+                <span className="text-xs text-gray-500">Sunday Services</span>
+                <p className="text-white font-medium">8:30 AM – 1:30 PM</p>
               </li>
             </ul>
           </div>
@@ -74,7 +65,7 @@ export default function Footer() {
 
         <div className="border-t border-white/5 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-500">
           <span>
-            © <Suspense fallback="2026"><CopyrightYear /></Suspense> Strong Tower of Zion Healing Ministries. All rights reserved.
+            © <Suspense fallback="2026"><CopyrightYear /></Suspense> Strong Tower of Zion Healing Center. All rights reserved.
           </span>
           <span>Made with purpose.</span>
         </div>

@@ -3,199 +3,237 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Church',
-  description: 'Visit Strong Tower of Zion Healing Ministries for worship, prayer, fellowship, and a welcoming community.',
+  title: 'Church Profile 2026',
+  description: 'Learn about Strong Tower of Zion Healing Center, its ministries, weekly programs, and work in Kira, Uganda.',
 }
 
-const ministries = [
-  { icon: 'W', title: 'Worship & Word', desc: 'Gather to praise, learn, pray, and respond to God together.' },
-  { icon: 'F', title: 'Families & Children', desc: 'A church community that encourages parents and nurtures young lives.' },
-  { icon: 'P', title: 'Prayer & Healing', desc: 'Compassionate prayer and spiritual support for people in every season.' },
-  { icon: 'C', title: 'Community Care', desc: 'Serving neighbours and families with practical love and generosity.' },
+const weeklyProgram = [
+  { day: 'Monday', items: [{ name: "Ministers' Altar", time: '4:00 PM – 6:00 PM' }] },
+  { day: 'Tuesday', items: [{ name: 'Intercession', time: '11:00 AM – 5:00 PM' }] },
+  {
+    day: 'Wednesday',
+    items: [
+      { name: 'Counseling', time: '9:00 AM – 4:00 PM' },
+      { name: 'Bible Study', time: '4:00 PM – 7:00 PM' },
+    ],
+  },
+  { day: 'Thursday', items: [{ name: 'Worship Team', time: '4:00 PM – 6:00 PM' }] },
+  { day: 'Friday', items: [{ name: 'Holy Spirit Encounter', time: '4:00 PM – 7:00 PM' }] },
+  { day: 'Saturday', items: [{ name: 'Worship Team', time: '4:00 PM – 6:00 PM' }] },
+  {
+    day: 'Sunday',
+    items: [
+      { name: 'Morning Service', time: '8:30 AM – 10:00 AM' },
+      { name: 'Second Service', time: '10:00 AM – 1:30 PM' },
+    ],
+  },
 ]
 
-const expectations = [
-  { n: '01', title: 'A genuine welcome', desc: 'Friendly people will help you feel at home and find your way when you arrive.' },
-  { n: '02', title: 'Joyful worship', desc: 'We lift our voices together with gratitude, expectation, and freedom.' },
-  { n: '03', title: 'A meaningful message', desc: 'Biblical teaching connects faith with the realities of everyday life.' },
-  { n: '04', title: 'Prayer and care', desc: 'There is space to receive prayer and find encouragement without judgment.' },
+const departments = ['Youth', 'Women', 'Men', 'Children', 'Worship Team', 'Intercessors']
+
+const futurePlans = [
+  'Expand the Vulnerable Children’s School with more classrooms and a feeding program.',
+  'Establish a Bible School to train pastors and evangelists.',
+  'Establish a Christian University for godly leadership.',
+]
+
+const supportNeeds = [
+  'Scholastic materials, feeding, and classrooms for the Vulnerable Children’s School.',
+  'Church land and building expansion.',
+  'The Bible School project.',
 ]
 
 export default function ChurchPage() {
   return (
     <>
-      {/* ── HERO ── */}
-      <section className="relative min-h-[80vh] flex items-end overflow-hidden">
+      <section className="relative min-h-[72vh] flex items-end overflow-hidden">
         <Image
           src="/pictures/himsan-prayer.jpg"
-          alt="Strong Tower congregation worshipping"
+          alt="Strong Tower of Zion congregation worshipping"
           fill
           className="object-cover"
           priority
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1e] via-[#0a0f1e]/60 to-[#0a0f1e]/20" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 pt-32 w-full">
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1e] via-[#0a0f1e]/65 to-[#0a0f1e]/20" />
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-32 w-full">
           <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">
-            Strong Tower of Zion Healing Ministries
+            Founded 1 June 2018 · Kira Division, Wakiso District, Uganda
           </p>
-          <h1 className="text-5xl md:text-6xl font-bold text-white mb-5 max-w-2xl leading-tight">
-            Come as you are.<br />
-            <em className="not-italic text-[#d4a843]">Encounter hope.</em>
+          <h1 className="text-5xl md:text-6xl font-bold text-white mb-5 max-w-3xl leading-tight">
+            Strong Tower of Zion<br />
+            <em className="not-italic text-[#d4a843]">Healing Center</em>
           </h1>
-          <p className="text-gray-300 text-lg max-w-xl mb-8 leading-relaxed">
-            A welcoming church family where we worship Jesus, pray with faith, care for people, and grow together in God&apos;s purpose.
+          <p className="text-gray-300 text-lg max-w-2xl mb-8 leading-relaxed">
+            A strong tower of refuge and healing to all nations through the power of Jesus Christ.
           </p>
-          <div className="flex flex-wrap gap-4 mb-10">
+          <div className="flex flex-wrap gap-4">
             <Link
-              href="/#contact"
-              className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-7 py-3.5 rounded-xl transition-all hover:scale-105"
+              href="#weekly-program"
+              className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-7 py-3.5 rounded-xl transition-all"
             >
-              Plan Your Sunday Visit
+              See Our Weekly Program
             </Link>
             <Link
-              href="/gallery"
+              href="#support"
               className="border border-white/20 hover:border-white text-white font-semibold px-7 py-3.5 rounded-xl transition-all"
             >
-              See Our Community →
-            </Link>
-          </div>
-          {/* Service card */}
-          <div className="inline-flex flex-wrap gap-6 bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl px-7 py-4">
-            <div>
-              <span className="text-gray-400 text-xs block mb-0.5">Sunday worship</span>
-              <strong className="text-white text-lg">10:00 AM</strong>
-            </div>
-            <div className="border-l border-white/10 pl-6">
-              <span className="text-gray-400 text-xs block mb-0.5">What to expect</span>
-              <strong className="text-white text-sm">Warm welcome · Worship · Word · Prayer</strong>
-            </div>
-            <Link href="/#contact" className="flex items-center gap-1 text-[#d4a843] font-semibold text-sm pl-4 border-l border-white/10">
-              Get directions →
+              Support Our Work
             </Link>
           </div>
         </div>
       </section>
 
-      {/* ── WELCOME ── */}
-      <section className="py-24">
+      <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="relative rounded-2xl overflow-hidden aspect-[4/3]">
-              <Image
-                src="/pictures/WhatsApp Image 2026-07-01 at 12.54.16 AM (1).jpeg"
-                alt="The Strong Tower congregation worshipping together"
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
-              <figcaption className="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm text-white text-xs px-3 py-1.5 rounded-full border border-white/20">
-                One family in faith
-              </figcaption>
-            </div>
-            <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">You are welcome here</p>
-              <h2 className="text-4xl font-bold text-white mb-5">A church where people are seen, loved, and strengthened.</h2>
-              <p className="text-gray-400 leading-relaxed mb-4">
-                Whether you are exploring faith, returning to church, or looking for a spiritual home, there is a place for you at Strong Tower of Zion.
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <article className="bg-[#111827] border border-white/8 rounded-2xl p-7">
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Our Vision · Proverbs 18:10</p>
+              <p className="text-white leading-relaxed">
+                To be a strong tower of refuge and healing to all nations through the power of Jesus Christ.
               </p>
-              <p className="text-gray-400 leading-relaxed mb-8">
-                Our gatherings make room for heartfelt worship, practical teaching, prayer, healing, fellowship, and service to the community.
+            </article>
+            <article className="bg-[#111827] border border-white/8 rounded-2xl p-7">
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Our Mission</p>
+              <p className="text-white leading-relaxed">
+                To win souls, heal the brokenhearted, and raise disciples through the Miraculous Power in the Name of Jesus Christ.
               </p>
-              <Link href="/#contact" className="text-[#d4a843] hover:text-white font-semibold transition-colors">
-                Tell us you are coming →
-              </Link>
-            </div>
+            </article>
+            <article className="bg-[#111827] border border-white/8 rounded-2xl p-7">
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Our Belief</p>
+              <p className="text-white leading-relaxed">
+                We believe in Jesus Christ—His Name brings Salvation, Miracles, Healing, Signs and Wonders. We believe in the Bible and the power of the Holy Spirit.
+              </p>
+            </article>
           </div>
-        </div>
-      </section>
 
-      {/* ── WHAT TO EXPECT ── */}
-      <section className="py-24 bg-[#070c18]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-            <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Your first Sunday</p>
-              <h2 className="text-4xl font-bold text-white">What you can expect.</h2>
-            </div>
-            <p className="text-gray-400 max-w-sm text-sm leading-relaxed">
-              No pressure and no need to have everything figured out — just a sincere welcome and a community ready to walk with you.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {expectations.map(({ n, title, desc }) => (
-              <div key={n} className="bg-white/3 border border-white/8 rounded-2xl p-7 hover:border-[#d4a843]/30 transition-all">
-                <span className="text-3xl font-black text-[#d4a843]/30 block mb-4">{n}</span>
-                <h3 className="text-white font-bold mb-2">{title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{desc}</p>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 mt-16">
+            <div className="bg-[#070c18] border border-white/8 rounded-2xl p-8">
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Leadership</p>
+              <h2 className="text-2xl font-bold text-white mb-5">Serving Kira and beyond.</h2>
+              <ul className="space-y-3 text-gray-300">
+                <li>Lead Pastors: Apostle Kabuye Swaibu and Pastor Hadijah Kabuye</li>
+                <li>Church Elders and Deacons</li>
+              </ul>
+              <h3 className="text-white font-semibold mt-7 mb-3">Church departments</h3>
+              <div className="flex flex-wrap gap-2">
+                {departments.map(department => (
+                  <span key={department} className="rounded-full bg-white/5 border border-white/10 px-3 py-1.5 text-sm text-gray-300">
+                    {department}
+                  </span>
+                ))}
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── MINISTRIES ── */}
-      <section className="py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-            <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Life together</p>
-              <h2 className="text-4xl font-bold text-white">There is a place for every generation.</h2>
             </div>
-            <p className="text-gray-400 max-w-sm text-sm leading-relaxed">
-              Faith grows stronger through relationships, service, and shared purpose throughout the week.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {ministries.map(({ icon, title, desc }) => (
-              <div key={title} className="bg-[#111827] border border-white/8 rounded-2xl p-7 hover:-translate-y-1 transition-all group">
-                <div className="w-11 h-11 rounded-xl bg-[#d4a843]/10 border border-[#d4a843]/30 text-[#d4a843] font-bold flex items-center justify-center mb-5 group-hover:bg-[#d4a843] group-hover:text-[#0a0f1e] transition-all">
-                  {icon}
+            <div className="bg-[#070c18] border border-white/8 rounded-2xl p-8">
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">Ministries & achievements</p>
+              <h2 className="text-2xl font-bold text-white mb-5">Faith in action.</h2>
+              <div className="space-y-5 text-gray-300 leading-relaxed">
+                <div>
+                  <h3 className="text-white font-semibold mb-1">The Church</h3>
+                  <p>A growing congregation in Kira with healing and deliverance services.</p>
                 </div>
-                <h3 className="text-white font-bold mb-2">{title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{desc}</p>
+                <div>
+                  <h3 className="text-white font-semibold mb-1">Vulnerable Children’s School — already started</h3>
+                  <p>
+                    The school is running, providing education, love, and hope to orphans and needy children in Kira. It needs support to grow.
+                  </p>
+                </div>
+                <p className="text-sm text-gray-400">
+                  Our weekly ministry also includes Sunday Healing Service, Bible Study, Friday Overnight Prayers, and Evangelism.
+                </p>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="weekly-program" className="py-20 bg-[#070c18]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-10">
+            <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Join us through the week</p>
+            <h2 className="text-4xl font-bold text-white">Weekly Program</h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {weeklyProgram.map(({ day, items }) => (
+              <article key={day} className="bg-[#111827] border border-white/8 rounded-2xl p-6">
+                <h3 className="text-[#d4a843] font-bold text-lg mb-4">{day}</h3>
+                <ul className="space-y-4">
+                  {items.map(({ name, time }) => (
+                    <li key={name}>
+                      <p className="text-white font-semibold">{name}</p>
+                      <p className="text-gray-400 text-sm mt-1">{time}</p>
+                    </li>
+                  ))}
+                </ul>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ── QUOTE BAND ── */}
-      <section className="py-20 bg-[#070c18]">
+      <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="relative rounded-2xl overflow-hidden aspect-[3/4] max-w-md mx-auto w-full">
-              <Image
-                src="/pictures/WhatsApp Image 2026-07-01 at 1.25.27 AM.jpeg"
-                alt="A pastor sharing the Word at Strong Tower of Zion"
-                fill
-                className="object-cover object-top"
-                sizes="(max-width: 1024px) 100vw, 448px"
-              />
-            </div>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
-              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-4">A life of purpose</p>
-              <blockquote className="text-2xl font-bold text-white leading-snug mb-6 italic">
-                &ldquo;Faith becomes visible when we worship together, care for people, and serve with love.&rdquo;
-              </blockquote>
-              <Link href="/gallery" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-6 py-3 rounded-xl inline-block transition-all">
-                Explore our gallery
-              </Link>
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Looking ahead</p>
+              <h2 className="text-3xl font-bold text-white mb-6">Our future plans</h2>
+              <ol className="space-y-4">
+                {futurePlans.map((plan, index) => (
+                  <li key={plan} className="flex gap-4 bg-[#111827] border border-white/8 rounded-xl p-5">
+                    <span className="text-[#d4a843] font-bold">{String(index + 1).padStart(2, '0')}</span>
+                    <span className="text-gray-300 leading-relaxed">{plan}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div id="support" className="scroll-mt-24">
+              <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Our appeal</p>
+              <h2 className="text-3xl font-bold text-white mb-3">Partner with us.</h2>
+              <p className="text-gray-400 leading-relaxed mb-5">
+                We welcome partners who can support these needs:
+              </p>
+              <ul className="space-y-3 mb-8">
+                {supportNeeds.map(need => (
+                  <li key={need} className="flex gap-3 text-gray-300">
+                    <span className="text-[#d4a843]" aria-hidden="true">✦</span>
+                    <span>{need}</span>
+                  </li>
+                ))}
+              </ul>
+              <h3 className="text-white font-semibold mb-4">Bank transfer details</h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <article className="bg-[#111827] border border-white/8 rounded-xl p-5">
+                  <h4 className="text-[#d4a843] font-semibold mb-3">Housing Finance Bank</h4>
+                  <dl className="space-y-2 text-sm">
+                    <div><dt className="text-gray-500">Account number</dt><dd className="text-white font-mono">1500133687</dd></div>
+                    <div><dt className="text-gray-500">Currency</dt><dd className="text-white">SHS (Ugandan Shillings)</dd></div>
+                    <div><dt className="text-gray-500">Form type</dt><dd className="text-white">Balance of Account Inquiry Slip</dd></div>
+                  </dl>
+                </article>
+                <article className="bg-[#111827] border border-white/8 rounded-xl p-5">
+                  <h4 className="text-[#d4a843] font-semibold mb-3">Centenary Bank</h4>
+                  <dl className="space-y-2 text-sm">
+                    <div><dt className="text-gray-500">Account name</dt><dd className="text-white">Kabuye Swaibu</dd></div>
+                    <div><dt className="text-gray-500">Account number</dt><dd className="text-white font-mono">3203286117</dd></div>
+                    <div><dt className="text-gray-500">Branch</dt><dd className="text-white">Entebbe Road Standard Branch</dd></div>
+                  </dl>
+                </article>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── CTA ── */}
-      <section className="py-24 bg-gradient-to-b from-[#0a0f1e] to-[#070c18] text-center">
-        <div className="max-w-2xl mx-auto px-4">
-          <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-3">This Sunday</p>
-          <h2 className="text-4xl font-bold text-white mb-4">There is a seat waiting for you.</h2>
-          <p className="text-gray-400 leading-relaxed mb-8">
-            Come worship with us and discover a community where you can heal, grow, and belong.
-          </p>
-          <Link href="/#contact" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-8 py-4 rounded-xl inline-block transition-all hover:scale-105">
-            Plan Your Visit
+      <section className="py-16 bg-[#070c18]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div>
+            <p className="text-[#d4a843] text-xs font-semibold tracking-widest uppercase mb-2">Visit or get in touch</p>
+            <h2 className="text-2xl font-bold text-white">Strong Tower of Zion Healing Center</h2>
+            <p className="text-gray-400 mt-2">Kira Division, Wakiso District, Uganda</p>
+            <p className="text-gray-400 text-sm mt-1">Lead Pastors: Apostle Kabuye Swaibu and Pastor Hadijah Kabuye</p>
+          </div>
+          <Link href="/#contact" className="bg-[#d4a843] hover:bg-[#b8912e] text-[#0a0f1e] font-bold px-7 py-3.5 rounded-xl transition-all shrink-0">
+            Contact the Church
           </Link>
         </div>
       </section>
