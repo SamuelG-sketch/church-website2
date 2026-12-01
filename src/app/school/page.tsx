@@ -123,6 +123,38 @@ export default function SchoolPage() {
         </div>
       </section>
 
+      {/* ── SCHOOL PROPOSAL ── */}
+      <section aria-labelledby="school-proposal" className="py-16 bg-[#F8F9FA]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto bg-white border border-[#14213D]/10 rounded-2xl p-8 md:p-10 shadow-sm">
+            <p className="text-[#0096C7] text-xs font-semibold tracking-widest uppercase mb-2">School project</p>
+            <h2 id="school-proposal" className="text-3xl font-bold text-[#14213D] mb-3">
+              Read the Land of Hope school proposal.
+            </h2>
+            <p className="text-[#64748B] leading-relaxed mb-6">
+              Learn more about the school&apos;s purpose, programs, and plans for growth in the project proposal.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href="/scholol%20proposal.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="bg-[#0096C7] hover:bg-[#007DA4] text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+              >
+                View proposal (PDF)
+              </a>
+              <a
+                href="/scholol%20proposal.pdf"
+                download="land-of-hope-christian-school-proposal.pdf"
+                className="border border-[#14213D]/20 hover:border-[#0096C7] text-[#14213D] font-semibold px-6 py-3 rounded-xl transition-colors"
+              >
+                Download PDF
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── SCHOOL LIFE ── */}
       <section id="school-life" className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
